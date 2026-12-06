@@ -1,6 +1,6 @@
 {
-  "updatedAt": "5.12.2026, 15:57",
-  "date": "2026-12-05",
+  "updatedAt": "6.12.2026, 16:07",
+  "date": "2026-12-06",
   "stats": {
     "withBarcode": 2534,
     "withoutBarcode": 0,
@@ -351,7 +351,7 @@
       "variant": "7 ק\"ג",
       "price": "349.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "רויאל קנין",
       "handle": "רויאל-קנין-רפואי-לחתול-יורינרי-1-5-קילו",
       "url": "https://www.anipet.co.il/products/רויאל-קנין-רפואי-לחתול-יורינרי-1-5-קילו",
@@ -2080,7 +2080,7 @@
       "variant": "1.5 ק\"ג",
       "price": "145.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "הילס",
       "handle": "הילס-i-d-רפואי-lowfat-לכלב-12-קילו",
       "url": "https://www.anipet.co.il/products/הילס-i-d-רפואי-lowfat-לכלב-12-קילו",
@@ -6550,7 +6550,7 @@
       "barcode": "819776025052",
       "title": "פטקס מיטה רטרו",
       "variant": "חום+קרם / 110 ס\"מ",
-      "price": "406.00",
+      "price": "369.00",
       "compareAtPrice": null,
       "available": false,
       "vendor": "PetEx",
@@ -6942,7 +6942,7 @@
       "variant": "שחור / 118X70",
       "price": "299.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "PetEx",
       "handle": "פטקס-מזרן-לכלב-במילוי-ספוג",
       "url": "https://www.anipet.co.il/products/פטקס-מזרן-לכלב-במילוי-ספוג",
@@ -7040,19 +7040,6 @@
       "productId": 15674225852787,
       "variantId": 67443002343795
     },
-    "7290000479477": {
-      "barcode": "7290000479477",
-      "title": "פטקס מעיל אופנוענים",
-      "variant": "M",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-אופנוענים-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-אופנוענים-xs",
-      "productId": 15674225852787,
-      "variantId": 67519241814387
-    },
     "7290000479422": {
       "barcode": "7290000479422",
       "title": "פטקס מעיל אופנוענים",
@@ -7066,10 +7053,10 @@
       "productId": 15674225852787,
       "variantId": 67519241847155
     },
-    "7290000479576": {
-      "barcode": "7290000479576",
+    "7290000479477": {
+      "barcode": "7290000479477",
       "title": "פטקס מעיל אופנוענים",
-      "variant": "XL",
+      "variant": "M",
       "price": "75.00",
       "compareAtPrice": null,
       "available": true,
@@ -7077,7 +7064,7 @@
       "handle": "פטקס-מעיל-אופנוענים-xs",
       "url": "https://www.anipet.co.il/products/פטקס-מעיל-אופנוענים-xs",
       "productId": 15674225852787,
-      "variantId": 67519241879923
+      "variantId": 67519241814387
     },
     "7290000479521": {
       "barcode": "7290000479521",
@@ -7092,6 +7079,19 @@
       "productId": 15674225852787,
       "variantId": 67519241912691
     },
+    "7290000479576": {
+      "barcode": "7290000479576",
+      "title": "פטקס מעיל אופנוענים",
+      "variant": "XL",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-מעיל-אופנוענים-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-אופנוענים-xs",
+      "productId": 15674225852787,
+      "variantId": 67519241879923
+    },
     "7290000479866": {
       "barcode": "7290000479866",
       "title": "פטקס סוויטשירט סגול הדפס",
@@ -7104,19 +7104,6 @@
       "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
       "productId": 15674225983859,
       "variantId": 67443002474867
-    },
-    "7290000479682": {
-      "barcode": "7290000479682",
-      "title": "פטקס סוויטשירט סגול הדפס",
-      "variant": "L",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
-      "productId": 15674225983859,
-      "variantId": 67519243026803
     },
     "7290000479910": {
       "barcode": "7290000479910",
@@ -7131,19 +7118,6 @@
       "productId": 15674225983859,
       "variantId": 67519243059571
     },
-    "7290000479279": {
-      "barcode": "7290000479279",
-      "title": "פטקס סוויטשירט סגול הדפס",
-      "variant": "XL",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
-      "productId": 15674225983859,
-      "variantId": 67519243092339
-    },
     "7290000479965": {
       "barcode": "7290000479965",
       "title": "פטקס סוויטשירט סגול הדפס",
@@ -7157,18 +7131,31 @@
       "productId": 15674225983859,
       "variantId": 67519243125107
     },
-    "7290000479859": {
-      "barcode": "7290000479859",
-      "title": "פטקס מעיל לבבות ג'ינס",
-      "variant": "M",
-      "price": "89.00",
+    "7290000479682": {
+      "barcode": "7290000479682",
+      "title": "פטקס סוויטשירט סגול הדפס",
+      "variant": "L",
+      "price": "75.00",
       "compareAtPrice": null,
       "available": true,
       "vendor": "PetEx",
-      "handle": "פטקס-מעיל-לבבות-גינס-m",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-לבבות-גינס-m",
-      "productId": 15674226049395,
-      "variantId": 67443002638707
+      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
+      "productId": 15674225983859,
+      "variantId": 67519243026803
+    },
+    "7290000479279": {
+      "barcode": "7290000479279",
+      "title": "פטקס סוויטשירט סגול הדפס",
+      "variant": "XL",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
+      "productId": 15674225983859,
+      "variantId": 67519243092339
     },
     "7290000479750": {
       "barcode": "7290000479750",
@@ -7196,6 +7183,19 @@
       "productId": 15674226049395,
       "variantId": 67519243911539
     },
+    "7290000479859": {
+      "barcode": "7290000479859",
+      "title": "פטקס מעיל לבבות ג'ינס",
+      "variant": "M",
+      "price": "89.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-מעיל-לבבות-גינס-m",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-לבבות-גינס-m",
+      "productId": 15674226049395,
+      "variantId": 67443002638707
+    },
     "7290000479903": {
       "barcode": "7290000479903",
       "title": "פטקס מעיל לבבות ג'ינס",
@@ -7222,6 +7222,19 @@
       "productId": 15674226049395,
       "variantId": 67519243977075
     },
+    "7290000479262": {
+      "barcode": "7290000479262",
+      "title": "פטקס פליז מנומר",
+      "variant": "XS",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-פליז-מנומר-s",
+      "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
+      "productId": 15674226278771,
+      "variantId": 67534837219699
+    },
     "7290000479316": {
       "barcode": "7290000479316",
       "title": "פטקס פליז מנומר",
@@ -7234,19 +7247,6 @@
       "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
       "productId": 15674226278771,
       "variantId": 67443003294067
-    },
-    "7290000479415": {
-      "barcode": "7290000479415",
-      "title": "פטקס פליז מנומר",
-      "variant": "L",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-פליז-מנומר-s",
-      "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
-      "productId": 15674226278771,
-      "variantId": 67534837154163
     },
     "7290000479361": {
       "barcode": "7290000479361",
@@ -7261,10 +7261,10 @@
       "productId": 15674226278771,
       "variantId": 67534837186931
     },
-    "7290000479262": {
-      "barcode": "7290000479262",
+    "7290000479415": {
+      "barcode": "7290000479415",
       "title": "פטקס פליז מנומר",
-      "variant": "XS",
+      "variant": "L",
       "price": "75.00",
       "compareAtPrice": null,
       "available": true,
@@ -7272,7 +7272,7 @@
       "handle": "פטקס-פליז-מנומר-s",
       "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
       "productId": 15674226278771,
-      "variantId": 67534837219699
+      "variantId": 67534837154163
     },
     "7290000479460": {
       "barcode": "7290000479460",
@@ -7352,32 +7352,6 @@
       "productId": 15674226311539,
       "variantId": 67534819819891
     },
-    "7290000479873": {
-      "barcode": "7290000479873",
-      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
-      "variant": "XL",
-      "price": "99.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "productId": 15674226999667,
-      "variantId": 67443004080499
-    },
-    "7290000479828": {
-      "barcode": "7290000479828",
-      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
-      "variant": "L",
-      "price": "99.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "productId": 15674226999667,
-      "variantId": 67519240995187
-    },
     "7290000479675": {
       "barcode": "7290000479675",
       "title": "פטקס מעיל פאף דוצ אפור-תכלת",
@@ -7417,31 +7391,31 @@
       "productId": 15674226999667,
       "variantId": 67519241093491
     },
-    "7290000479507": {
-      "barcode": "7290000479507",
-      "title": "פטקס סוודר מנטה",
-      "variant": "S",
-      "price": "79.00",
+    "7290000479828": {
+      "barcode": "7290000479828",
+      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
+      "variant": "L",
+      "price": "99.00",
       "compareAtPrice": null,
       "available": true,
       "vendor": "PetEx",
-      "handle": "פטקס-סוודר-מנטה-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
-      "productId": 15674227065203,
-      "variantId": 67443004178803
+      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "productId": 15674226999667,
+      "variantId": 67519240995187
     },
-    "7290000479651": {
-      "barcode": "7290000479651",
-      "title": "פטקס סוודר מנטה",
+    "7290000479873": {
+      "barcode": "7290000479873",
+      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
       "variant": "XL",
-      "price": "79.00",
+      "price": "99.00",
       "compareAtPrice": null,
       "available": true,
       "vendor": "PetEx",
-      "handle": "פטקס-סוודר-מנטה-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
-      "productId": 15674227065203,
-      "variantId": 67520460292467
+      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "productId": 15674226999667,
+      "variantId": 67443004080499
     },
     "7290000479453": {
       "barcode": "7290000479453",
@@ -7456,10 +7430,10 @@
       "productId": 15674227065203,
       "variantId": 67520460325235
     },
-    "7290000479606": {
-      "barcode": "7290000479606",
+    "7290000479507": {
+      "barcode": "7290000479507",
       "title": "פטקס סוודר מנטה",
-      "variant": "L",
+      "variant": "S",
       "price": "79.00",
       "compareAtPrice": null,
       "available": true,
@@ -7467,7 +7441,7 @@
       "handle": "פטקס-סוודר-מנטה-s",
       "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
       "productId": 15674227065203,
-      "variantId": 67520460358003
+      "variantId": 67443004178803
     },
     "7290000479552": {
       "barcode": "7290000479552",
@@ -7482,6 +7456,32 @@
       "productId": 15674227065203,
       "variantId": 67520460390771
     },
+    "7290000479606": {
+      "barcode": "7290000479606",
+      "title": "פטקס סוודר מנטה",
+      "variant": "L",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-מנטה-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
+      "productId": 15674227065203,
+      "variantId": 67520460358003
+    },
+    "7290000479651": {
+      "barcode": "7290000479651",
+      "title": "פטקס סוודר מנטה",
+      "variant": "XL",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-מנטה-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
+      "productId": 15674227065203,
+      "variantId": 67520460292467
+    },
     "7290000479736": {
       "barcode": "7290000479736",
       "title": "פטקס מעיל גשם דפוס כלבים",
@@ -7494,32 +7494,6 @@
       "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
       "productId": 15674227163507,
       "variantId": 67443004309875
-    },
-    "7290000479330": {
-      "barcode": "7290000479330",
-      "title": "פטקס מעיל גשם דפוס כלבים",
-      "variant": "L",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "productId": 15674227163507,
-      "variantId": 67519238373747
-    },
-    "7290000479286": {
-      "barcode": "7290000479286",
-      "title": "פטקס מעיל גשם דפוס כלבים",
-      "variant": "M",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "productId": 15674227163507,
-      "variantId": 67519238406515
     },
     "7290000479231": {
       "barcode": "7290000479231",
@@ -7534,10 +7508,23 @@
       "productId": 15674227163507,
       "variantId": 67519238439283
     },
-    "7290000479439": {
-      "barcode": "7290000479439",
+    "7290000479286": {
+      "barcode": "7290000479286",
       "title": "פטקס מעיל גשם דפוס כלבים",
-      "variant": "XL",
+      "variant": "M",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": false,
+      "vendor": "PetEx",
+      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "productId": 15674227163507,
+      "variantId": 67519238406515
+    },
+    "7290000479330": {
+      "barcode": "7290000479330",
+      "title": "פטקס מעיל גשם דפוס כלבים",
+      "variant": "L",
       "price": "75.00",
       "compareAtPrice": null,
       "available": true,
@@ -7545,20 +7532,20 @@
       "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
       "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
       "productId": 15674227163507,
-      "variantId": 67521307967859
+      "variantId": 67519238373747
     },
-    "7290000479583": {
-      "barcode": "7290000479583",
-      "title": "פטקס סוודר ורוד",
-      "variant": "S",
-      "price": "79.00",
+    "7290000479439": {
+      "barcode": "7290000479439",
+      "title": "פטקס מעיל גשם דפוס כלבים",
+      "variant": "XL",
+      "price": "75.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "PetEx",
-      "handle": "פטקס-סוודר-ורוד-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
-      "productId": 15674227294579,
-      "variantId": 67443004440947
+      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "productId": 15674227163507,
+      "variantId": 67521307967859
     },
     "7290000479538": {
       "barcode": "7290000479538",
@@ -7573,6 +7560,19 @@
       "productId": 15674227294579,
       "variantId": 67520460783987
     },
+    "7290000479583": {
+      "barcode": "7290000479583",
+      "title": "פטקס סוודר ורוד",
+      "variant": "S",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-ורוד-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
+      "productId": 15674227294579,
+      "variantId": 67443004440947
+    },
     "7290000479255": {
       "barcode": "7290000479255",
       "title": "פטקס סוודר ורוד",
@@ -7586,19 +7586,6 @@
       "productId": 15674227294579,
       "variantId": 67520460816755
     },
-    "7290000479354": {
-      "barcode": "7290000479354",
-      "title": "פטקס סוודר ורוד",
-      "variant": "XL",
-      "price": "79.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-סוודר-ורוד-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
-      "productId": 15674227294579,
-      "variantId": 67520460849523
-    },
     "7290000479309": {
       "barcode": "7290000479309",
       "title": "פטקס סוודר ורוד",
@@ -7611,6 +7598,19 @@
       "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
       "productId": 15674227294579,
       "variantId": 67534819492211
+    },
+    "7290000479354": {
+      "barcode": "7290000479354",
+      "title": "פטקס סוודר ורוד",
+      "variant": "XL",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-ורוד-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
+      "productId": 15674227294579,
+      "variantId": 67520460849523
     },
     "7290000479408": {
       "barcode": "7290000479408",
@@ -11180,7 +11180,7 @@
       "variant": "",
       "price": "55.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "KONG",
       "handle": "קונג-גומז-עצם-דנטלית-m-l-pfd11",
       "url": "https://www.anipet.co.il/products/קונג-גומז-עצם-דנטלית-m-l-pfd11",
@@ -12116,7 +12116,7 @@
       "variant": "",
       "price": "19.90",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "טומי",
       "handle": "חטיף-tomi-לחתול-בטעם-סלמון-וטרוט-30-גרם-סטיקים",
       "url": "https://www.anipet.co.il/products/חטיף-tomi-לחתול-בטעם-סלמון-וטרוט-30-גרם-סטיקים",
@@ -12701,7 +12701,7 @@
       "variant": "",
       "price": "129.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "פרו פלאן",
       "handle": "פרו-פלאן-כלב-גור-גזע-קטן-עוף-3-קילו",
       "url": "https://www.anipet.co.il/products/פרו-פלאן-כלב-גור-גזע-קטן-עוף-3-קילו",
@@ -13702,7 +13702,7 @@
       "variant": "",
       "price": "259.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "אוונט",
       "handle": "אוונט-גאסט-חתול-סטרילייזד-8-קילו",
       "url": "https://www.anipet.co.il/products/אוונט-גאסט-חתול-סטרילייזד-8-קילו",
@@ -14482,7 +14482,7 @@
       "variant": "",
       "price": "159.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "Flamingo",
       "handle": "flamingo-תיק-נשיאה-דיווינה-לכלב-ולחתול-בצבע-שחור",
       "url": "https://www.anipet.co.il/products/flamingo-תיק-נשיאה-דיווינה-לכלב-ולחתול-בצבע-שחור",
@@ -16939,7 +16939,7 @@
       "variant": "",
       "price": "109.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "עצמות Hunt",
       "handle": "hunt-בולי-סטיק-לכלב-250-גרם-10-יחידות",
       "url": "https://www.anipet.co.il/products/hunt-בולי-סטיק-לכלב-250-גרם-10-יחידות",
@@ -17290,7 +17290,7 @@
       "variant": "",
       "price": "9.90",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "וט לייף",
       "handle": "וט-לייף-שימור-לחתול-היפואלרגני-חזיר-85-גרם",
       "url": "https://www.anipet.co.il/products/וט-לייף-שימור-לחתול-היפואלרגני-חזיר-85-גרם",
@@ -19981,7 +19981,7 @@
       "variant": "",
       "price": "49.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "עצמות Hunt",
       "handle": "hunt-קרקפת-באפלו-לכלב-250-גרם",
       "url": "https://www.anipet.co.il/products/hunt-קרקפת-באפלו-לכלב-250-גרם",
@@ -21151,7 +21151,7 @@
       "variant": "1.5 ק\"ג",
       "price": "105.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "ND",
       "handle": "nd-חתול-בוגר-אנסס-כבש-אוכמניות",
       "url": "https://www.anipet.co.il/products/nd-חתול-בוגר-אנסס-כבש-אוכמניות",
@@ -22919,7 +22919,7 @@
       "variant": "3.6 ק\"ג",
       "price": "90.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "אורבן קט",
       "handle": "אורבן-קט-מזון-יבש-לחתול",
       "url": "https://www.anipet.co.il/products/אורבן-קט-מזון-יבש-לחתול",
@@ -26169,7 +26169,7 @@
       "variant": "",
       "price": "330.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "ND",
       "handle": "nd-אנסס-עוף-רימון-כלב-לייט-12-קילו",
       "url": "https://www.anipet.co.il/products/nd-אנסס-עוף-רימון-כלב-לייט-12-קילו",
@@ -33215,7 +33215,7 @@
       "barcode": "819776025052",
       "title": "פטקס מיטה רטרו",
       "variant": "חום+קרם / 110 ס\"מ",
-      "price": "406.00",
+      "price": "369.00",
       "compareAtPrice": null,
       "available": false,
       "vendor": "PetEx",
@@ -33659,7 +33659,7 @@
       "variant": "שחור / 118X70",
       "price": "299.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "PetEx",
       "handle": "פטקס-מזרן-לכלב-במילוי-ספוג",
       "url": "https://www.anipet.co.il/products/פטקס-מזרן-לכלב-במילוי-ספוג",
@@ -33771,19 +33771,6 @@
       "variantId": 67443002343795
     },
     {
-      "barcode": "7290000479477",
-      "title": "פטקס מעיל אופנוענים",
-      "variant": "M",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-אופנוענים-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-אופנוענים-xs",
-      "productId": 15674225852787,
-      "variantId": 67519241814387
-    },
-    {
       "barcode": "7290000479422",
       "title": "פטקס מעיל אופנוענים",
       "variant": "S",
@@ -33797,9 +33784,9 @@
       "variantId": 67519241847155
     },
     {
-      "barcode": "7290000479576",
+      "barcode": "7290000479477",
       "title": "פטקס מעיל אופנוענים",
-      "variant": "XL",
+      "variant": "M",
       "price": "75.00",
       "compareAtPrice": null,
       "available": true,
@@ -33807,7 +33794,7 @@
       "handle": "פטקס-מעיל-אופנוענים-xs",
       "url": "https://www.anipet.co.il/products/פטקס-מעיל-אופנוענים-xs",
       "productId": 15674225852787,
-      "variantId": 67519241879923
+      "variantId": 67519241814387
     },
     {
       "barcode": "7290000479521",
@@ -33823,6 +33810,19 @@
       "variantId": 67519241912691
     },
     {
+      "barcode": "7290000479576",
+      "title": "פטקס מעיל אופנוענים",
+      "variant": "XL",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-מעיל-אופנוענים-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-אופנוענים-xs",
+      "productId": 15674225852787,
+      "variantId": 67519241879923
+    },
+    {
       "barcode": "7290000479866",
       "title": "פטקס סוויטשירט סגול הדפס",
       "variant": "XS",
@@ -33834,19 +33834,6 @@
       "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
       "productId": 15674225983859,
       "variantId": 67443002474867
-    },
-    {
-      "barcode": "7290000479682",
-      "title": "פטקס סוויטשירט סגול הדפס",
-      "variant": "L",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
-      "productId": 15674225983859,
-      "variantId": 67519243026803
     },
     {
       "barcode": "7290000479910",
@@ -33862,19 +33849,6 @@
       "variantId": 67519243059571
     },
     {
-      "barcode": "7290000479279",
-      "title": "פטקס סוויטשירט סגול הדפס",
-      "variant": "XL",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
-      "productId": 15674225983859,
-      "variantId": 67519243092339
-    },
-    {
       "barcode": "7290000479965",
       "title": "פטקס סוויטשירט סגול הדפס",
       "variant": "M",
@@ -33888,17 +33862,30 @@
       "variantId": 67519243125107
     },
     {
-      "barcode": "7290000479859",
-      "title": "פטקס מעיל לבבות ג'ינס",
-      "variant": "M",
-      "price": "89.00",
+      "barcode": "7290000479682",
+      "title": "פטקס סוויטשירט סגול הדפס",
+      "variant": "L",
+      "price": "75.00",
       "compareAtPrice": null,
       "available": true,
       "vendor": "PetEx",
-      "handle": "פטקס-מעיל-לבבות-גינס-m",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-לבבות-גינס-m",
-      "productId": 15674226049395,
-      "variantId": 67443002638707
+      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
+      "productId": 15674225983859,
+      "variantId": 67519243026803
+    },
+    {
+      "barcode": "7290000479279",
+      "title": "פטקס סוויטשירט סגול הדפס",
+      "variant": "XL",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוויטשירט-סגול-הדפס-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-סוויטשירט-סגול-הדפס-xs",
+      "productId": 15674225983859,
+      "variantId": 67519243092339
     },
     {
       "barcode": "7290000479750",
@@ -33927,6 +33914,19 @@
       "variantId": 67519243911539
     },
     {
+      "barcode": "7290000479859",
+      "title": "פטקס מעיל לבבות ג'ינס",
+      "variant": "M",
+      "price": "89.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-מעיל-לבבות-גינס-m",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-לבבות-גינס-m",
+      "productId": 15674226049395,
+      "variantId": 67443002638707
+    },
+    {
       "barcode": "7290000479903",
       "title": "פטקס מעיל לבבות ג'ינס",
       "variant": "L",
@@ -33953,6 +33953,19 @@
       "variantId": 67519243977075
     },
     {
+      "barcode": "7290000479262",
+      "title": "פטקס פליז מנומר",
+      "variant": "XS",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-פליז-מנומר-s",
+      "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
+      "productId": 15674226278771,
+      "variantId": 67534837219699
+    },
+    {
       "barcode": "7290000479316",
       "title": "פטקס פליז מנומר",
       "variant": "S",
@@ -33964,19 +33977,6 @@
       "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
       "productId": 15674226278771,
       "variantId": 67443003294067
-    },
-    {
-      "barcode": "7290000479415",
-      "title": "פטקס פליז מנומר",
-      "variant": "L",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-פליז-מנומר-s",
-      "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
-      "productId": 15674226278771,
-      "variantId": 67534837154163
     },
     {
       "barcode": "7290000479361",
@@ -33992,9 +33992,9 @@
       "variantId": 67534837186931
     },
     {
-      "barcode": "7290000479262",
+      "barcode": "7290000479415",
       "title": "פטקס פליז מנומר",
-      "variant": "XS",
+      "variant": "L",
       "price": "75.00",
       "compareAtPrice": null,
       "available": true,
@@ -34002,7 +34002,7 @@
       "handle": "פטקס-פליז-מנומר-s",
       "url": "https://www.anipet.co.il/products/פטקס-פליז-מנומר-s",
       "productId": 15674226278771,
-      "variantId": 67534837219699
+      "variantId": 67534837154163
     },
     {
       "barcode": "7290000479460",
@@ -34083,32 +34083,6 @@
       "variantId": 67534819819891
     },
     {
-      "barcode": "7290000479873",
-      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
-      "variant": "XL",
-      "price": "99.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "productId": 15674226999667,
-      "variantId": 67443004080499
-    },
-    {
-      "barcode": "7290000479828",
-      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
-      "variant": "L",
-      "price": "99.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
-      "productId": 15674226999667,
-      "variantId": 67519240995187
-    },
-    {
       "barcode": "7290000479675",
       "title": "פטקס מעיל פאף דוצ אפור-תכלת",
       "variant": "XS",
@@ -34148,30 +34122,30 @@
       "variantId": 67519241093491
     },
     {
-      "barcode": "7290000479507",
-      "title": "פטקס סוודר מנטה",
-      "variant": "S",
-      "price": "79.00",
+      "barcode": "7290000479828",
+      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
+      "variant": "L",
+      "price": "99.00",
       "compareAtPrice": null,
       "available": true,
       "vendor": "PetEx",
-      "handle": "פטקס-סוודר-מנטה-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
-      "productId": 15674227065203,
-      "variantId": 67443004178803
+      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "productId": 15674226999667,
+      "variantId": 67519240995187
     },
     {
-      "barcode": "7290000479651",
-      "title": "פטקס סוודר מנטה",
+      "barcode": "7290000479873",
+      "title": "פטקס מעיל פאף דוצ אפור-תכלת",
       "variant": "XL",
-      "price": "79.00",
+      "price": "99.00",
       "compareAtPrice": null,
       "available": true,
       "vendor": "PetEx",
-      "handle": "פטקס-סוודר-מנטה-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
-      "productId": 15674227065203,
-      "variantId": 67520460292467
+      "handle": "פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-פאף-דוצ-אפור-תכלת-xl",
+      "productId": 15674226999667,
+      "variantId": 67443004080499
     },
     {
       "barcode": "7290000479453",
@@ -34187,9 +34161,9 @@
       "variantId": 67520460325235
     },
     {
-      "barcode": "7290000479606",
+      "barcode": "7290000479507",
       "title": "פטקס סוודר מנטה",
-      "variant": "L",
+      "variant": "S",
       "price": "79.00",
       "compareAtPrice": null,
       "available": true,
@@ -34197,7 +34171,7 @@
       "handle": "פטקס-סוודר-מנטה-s",
       "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
       "productId": 15674227065203,
-      "variantId": 67520460358003
+      "variantId": 67443004178803
     },
     {
       "barcode": "7290000479552",
@@ -34213,6 +34187,32 @@
       "variantId": 67520460390771
     },
     {
+      "barcode": "7290000479606",
+      "title": "פטקס סוודר מנטה",
+      "variant": "L",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-מנטה-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
+      "productId": 15674227065203,
+      "variantId": 67520460358003
+    },
+    {
+      "barcode": "7290000479651",
+      "title": "פטקס סוודר מנטה",
+      "variant": "XL",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-מנטה-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-מנטה-s",
+      "productId": 15674227065203,
+      "variantId": 67520460292467
+    },
+    {
       "barcode": "7290000479736",
       "title": "פטקס מעיל גשם דפוס כלבים",
       "variant": "XS",
@@ -34224,32 +34224,6 @@
       "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
       "productId": 15674227163507,
       "variantId": 67443004309875
-    },
-    {
-      "barcode": "7290000479330",
-      "title": "פטקס מעיל גשם דפוס כלבים",
-      "variant": "L",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "productId": 15674227163507,
-      "variantId": 67519238373747
-    },
-    {
-      "barcode": "7290000479286",
-      "title": "פטקס מעיל גשם דפוס כלבים",
-      "variant": "M",
-      "price": "75.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
-      "productId": 15674227163507,
-      "variantId": 67519238406515
     },
     {
       "barcode": "7290000479231",
@@ -34265,9 +34239,22 @@
       "variantId": 67519238439283
     },
     {
-      "barcode": "7290000479439",
+      "barcode": "7290000479286",
       "title": "פטקס מעיל גשם דפוס כלבים",
-      "variant": "XL",
+      "variant": "M",
+      "price": "75.00",
+      "compareAtPrice": null,
+      "available": false,
+      "vendor": "PetEx",
+      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "productId": 15674227163507,
+      "variantId": 67519238406515
+    },
+    {
+      "barcode": "7290000479330",
+      "title": "פטקס מעיל גשם דפוס כלבים",
+      "variant": "L",
       "price": "75.00",
       "compareAtPrice": null,
       "available": true,
@@ -34275,20 +34262,20 @@
       "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
       "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
       "productId": 15674227163507,
-      "variantId": 67521307967859
+      "variantId": 67519238373747
     },
     {
-      "barcode": "7290000479583",
-      "title": "פטקס סוודר ורוד",
-      "variant": "S",
-      "price": "79.00",
+      "barcode": "7290000479439",
+      "title": "פטקס מעיל גשם דפוס כלבים",
+      "variant": "XL",
+      "price": "75.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "PetEx",
-      "handle": "פטקס-סוודר-ורוד-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
-      "productId": 15674227294579,
-      "variantId": 67443004440947
+      "handle": "פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "url": "https://www.anipet.co.il/products/פטקס-מעיל-גשם-דפוס-כלבים-xs",
+      "productId": 15674227163507,
+      "variantId": 67521307967859
     },
     {
       "barcode": "7290000479538",
@@ -34304,6 +34291,19 @@
       "variantId": 67520460783987
     },
     {
+      "barcode": "7290000479583",
+      "title": "פטקס סוודר ורוד",
+      "variant": "S",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-ורוד-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
+      "productId": 15674227294579,
+      "variantId": 67443004440947
+    },
+    {
       "barcode": "7290000479255",
       "title": "פטקס סוודר ורוד",
       "variant": "M",
@@ -34317,19 +34317,6 @@
       "variantId": 67520460816755
     },
     {
-      "barcode": "7290000479354",
-      "title": "פטקס סוודר ורוד",
-      "variant": "XL",
-      "price": "79.00",
-      "compareAtPrice": null,
-      "available": true,
-      "vendor": "PetEx",
-      "handle": "פטקס-סוודר-ורוד-s",
-      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
-      "productId": 15674227294579,
-      "variantId": 67520460849523
-    },
-    {
       "barcode": "7290000479309",
       "title": "פטקס סוודר ורוד",
       "variant": "L",
@@ -34341,6 +34328,19 @@
       "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
       "productId": 15674227294579,
       "variantId": 67534819492211
+    },
+    {
+      "barcode": "7290000479354",
+      "title": "פטקס סוודר ורוד",
+      "variant": "XL",
+      "price": "79.00",
+      "compareAtPrice": null,
+      "available": true,
+      "vendor": "PetEx",
+      "handle": "פטקס-סוודר-ורוד-s",
+      "url": "https://www.anipet.co.il/products/פטקס-סוודר-ורוד-s",
+      "productId": 15674227294579,
+      "variantId": 67520460849523
     },
     {
       "barcode": "7290000479408",
@@ -38196,7 +38196,7 @@
       "variant": "",
       "price": "55.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "KONG",
       "handle": "קונג-גומז-עצם-דנטלית-m-l-pfd11",
       "url": "https://www.anipet.co.il/products/קונג-גומז-עצם-דנטלית-m-l-pfd11",
@@ -39249,7 +39249,7 @@
       "variant": "",
       "price": "19.90",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "טומי",
       "handle": "חטיף-tomi-לחתול-בטעם-סלמון-וטרוט-30-גרם-סטיקים",
       "url": "https://www.anipet.co.il/products/חטיף-tomi-לחתול-בטעם-סלמון-וטרוט-30-גרם-סטיקים",
@@ -40029,7 +40029,7 @@
       "variant": "",
       "price": "129.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "פרו פלאן",
       "handle": "פרו-פלאן-כלב-גור-גזע-קטן-עוף-3-קילו",
       "url": "https://www.anipet.co.il/products/פרו-פלאן-כלב-גור-גזע-קטן-עוף-3-קילו",
@@ -41290,7 +41290,7 @@
       "variant": "",
       "price": "259.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "אוונט",
       "handle": "אוונט-גאסט-חתול-סטרילייזד-8-קילו",
       "url": "https://www.anipet.co.il/products/אוונט-גאסט-חתול-סטרילייזד-8-קילו",
@@ -42278,7 +42278,7 @@
       "variant": "",
       "price": "159.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "Flamingo",
       "handle": "flamingo-תיק-נשיאה-דיווינה-לכלב-ולחתול-בצבע-שחור",
       "url": "https://www.anipet.co.il/products/flamingo-תיק-נשיאה-דיווינה-לכלב-ולחתול-בצבע-שחור",
@@ -45372,7 +45372,7 @@
       "variant": "",
       "price": "109.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "עצמות Hunt",
       "handle": "hunt-בולי-סטיק-לכלב-250-גרם-10-יחידות",
       "url": "https://www.anipet.co.il/products/hunt-בולי-סטיק-לכלב-250-גרם-10-יחידות",
@@ -46061,7 +46061,7 @@
       "variant": "",
       "price": "9.90",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "וט לייף",
       "handle": "וט-לייף-שימור-לחתול-היפואלרגני-חזיר-85-גרם",
       "url": "https://www.anipet.co.il/products/וט-לייף-שימור-לחתול-היפואלרגני-חזיר-85-גרם",
@@ -48167,7 +48167,7 @@
       "variant": "1.5 ק\"ג",
       "price": "145.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "הילס",
       "handle": "הילס-i-d-רפואי-lowfat-לכלב-12-קילו",
       "url": "https://www.anipet.co.il/products/הילס-i-d-רפואי-lowfat-לכלב-12-קילו",
@@ -49012,7 +49012,7 @@
       "variant": "",
       "price": "49.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "עצמות Hunt",
       "handle": "hunt-קרקפת-באפלו-לכלב-250-גרם",
       "url": "https://www.anipet.co.il/products/hunt-קרקפת-באפלו-לכלב-250-גרם",
@@ -50663,7 +50663,7 @@
       "variant": "1.5 ק\"ג",
       "price": "105.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "ND",
       "handle": "nd-חתול-בוגר-אנסס-כבש-אוכמניות",
       "url": "https://www.anipet.co.il/products/nd-חתול-בוגר-אנסס-כבש-אוכמניות",
@@ -52717,7 +52717,7 @@
       "variant": "3.6 ק\"ג",
       "price": "90.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "אורבן קט",
       "handle": "אורבן-קט-מזון-יבש-לחתול",
       "url": "https://www.anipet.co.il/products/אורבן-קט-מזון-יבש-לחתול",
@@ -55382,7 +55382,7 @@
       "variant": "7 ק\"ג",
       "price": "349.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "רויאל קנין",
       "handle": "רויאל-קנין-רפואי-לחתול-יורינרי-1-5-קילו",
       "url": "https://www.anipet.co.il/products/רויאל-קנין-רפואי-לחתול-יורינרי-1-5-קילו",
@@ -56409,7 +56409,7 @@
       "variant": "",
       "price": "330.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "ND",
       "handle": "nd-אנסס-עוף-רימון-כלב-לייט-12-קילו",
       "url": "https://www.anipet.co.il/products/nd-אנסס-עוף-רימון-כלב-לייט-12-קילו",
