@@ -1,6 +1,23 @@
 {
   "runs": [
     {
+      "date": "2026-12-07",
+      "updatedAt": "7.12.2026, 18:35",
+      "count": 1,
+      "changes": [
+        {
+          "barcode": "3016505908120",
+          "title": "מיטה מלבנית O&B לכלב",
+          "variant": "L",
+          "oldPrice": "139.00",
+          "newPrice": "189.00",
+          "diff": "50.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/מיטה-מלבנית-o-b-לכלב"
+        }
+      ]
+    },
+    {
       "date": "2026-12-06",
       "updatedAt": "6.12.2026, 16:07",
       "count": 1,

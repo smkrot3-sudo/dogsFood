@@ -1,17 +1,17 @@
 {
-  "date": "2026-12-06",
-  "updatedAt": "6.12.2026, 16:07",
+  "date": "2026-12-07",
+  "updatedAt": "7.12.2026, 18:35",
   "count": 1,
   "changes": [
     {
-      "barcode": "819776025052",
-      "title": "פטקס מיטה רטרו",
-      "variant": "חום+קרם / 110 ס\"מ",
-      "oldPrice": "406.00",
-      "newPrice": "369.00",
-      "diff": "-37.00",
-      "direction": "down",
-      "url": "https://www.anipet.co.il/products/פטקס-מיטה-רטרו-חום-קרם-60-סמ"
+      "barcode": "3016505908120",
+      "title": "מיטה מלבנית O&B לכלב",
+      "variant": "L",
+      "oldPrice": "139.00",
+      "newPrice": "189.00",
+      "diff": "50.00",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/מיטה-מלבנית-o-b-לכלב"
     }
   ]
 }
