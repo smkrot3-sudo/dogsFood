@@ -1,17 +1,47 @@
 {
-  "date": "2026-12-07",
-  "updatedAt": "7.12.2026, 18:35",
-  "count": 1,
+  "date": "2026-12-08",
+  "updatedAt": "8.12.2026, 18:09",
+  "count": 4,
   "changes": [
     {
-      "barcode": "3016505908120",
-      "title": "מיטה מלבנית O&B לכלב",
-      "variant": "L",
-      "oldPrice": "139.00",
-      "newPrice": "189.00",
-      "diff": "50.00",
+      "barcode": "8005852613530",
+      "title": "שזיר משלים טרופי טונה ואננס בג'לי 75 ג'",
+      "variant": "",
+      "oldPrice": "6.50",
+      "newPrice": "6.90",
+      "diff": "0.40",
       "direction": "up",
-      "url": "https://www.anipet.co.il/products/מיטה-מלבנית-o-b-לכלב"
+      "url": "https://www.anipet.co.il/products/שזיר-משלים-טרופי-טונה-ואננס-בגלי-75-ג"
+    },
+    {
+      "barcode": "8005852613547",
+      "title": "שזיר משלים טרופי טונה ומנגו בציר 75 ג'",
+      "variant": "",
+      "oldPrice": "6.50",
+      "newPrice": "6.90",
+      "diff": "0.40",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/שזיר-משלים-טרופי-טונה-ומנגו-בציר-75-ג"
+    },
+    {
+      "barcode": "8005852613554",
+      "title": "שזיר משלים טרופי טונה וקיווי בג'לי 75 ג'",
+      "variant": "",
+      "oldPrice": "6.50",
+      "newPrice": "6.90",
+      "diff": "0.40",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/שזיר-משלים-טרופי-טונה-וקיווי-בגלי-75-ג"
+    },
+    {
+      "barcode": "8005852613509",
+      "title": "שזיר משלים טרופי טונה ופפאיה בג'לי 75 ג'",
+      "variant": "",
+      "oldPrice": "6.50",
+      "newPrice": "6.90",
+      "diff": "0.40",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/שזיר-משלים-טרופי-טונה-ופפאיה-בגלי-75-ג"
     }
   ]
 }
