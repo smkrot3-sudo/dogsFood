@@ -1,6 +1,23 @@
 {
   "runs": [
     {
+      "date": "2026-12-13",
+      "updatedAt": "13.12.2026, 21:41",
+      "count": 1,
+      "changes": [
+        {
+          "barcode": "22517506851",
+          "title": "שירותים חצי אוטמטיים SMART SIFT Catit",
+          "variant": "",
+          "oldPrice": "469.00",
+          "newPrice": "539.00",
+          "diff": "70.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/שירותים-חצי-אוטמטיים-smart-sift"
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "updatedAt": "8.12.2026, 18:09",
       "count": 4,
