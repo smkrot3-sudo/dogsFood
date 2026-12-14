@@ -1,6 +1,183 @@
 {
   "runs": [
     {
+      "date": "2026-12-14",
+      "updatedAt": "14.12.2026, 23:55",
+      "count": 17,
+      "changes": [
+        {
+          "barcode": "72980115121476",
+          "title": "פטקס מיטת לאונג'ר",
+          "variant": "אפור / L",
+          "oldPrice": "379.00",
+          "newPrice": "459.00",
+          "diff": "80.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטת-לאונגר"
+        },
+        {
+          "barcode": "6934930202200",
+          "title": "פטקס מיטת לאונג'ר",
+          "variant": "אפור / M",
+          "oldPrice": "249.00",
+          "newPrice": "319.00",
+          "diff": "70.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטת-לאונגר"
+        },
+        {
+          "barcode": "6934930203054",
+          "title": "פטקס מזרן לכלב במילוי ספוג",
+          "variant": "תכלת / 90X70X8",
+          "oldPrice": "229.00",
+          "newPrice": "279.00",
+          "diff": "50.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מזרן-לכלב-במילוי-ספוג"
+        },
+        {
+          "barcode": "4032254749127",
+          "title": "ג'וסרה קולינס לחתול בוגר בררן 15 ק\"ג",
+          "variant": "",
+          "oldPrice": "309.00",
+          "newPrice": "359.00",
+          "diff": "50.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/גוסרה-קולינס-לחתול-בוגר-בררן-15-קילו"
+        },
+        {
+          "barcode": "7290115120035",
+          "title": "פטקס מזרון אורטופדי חום",
+          "variant": "ללא / 118/70",
+          "oldPrice": "559.00",
+          "newPrice": "595.00",
+          "diff": "36.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מזרון-אורטופדי-חום"
+        },
+        {
+          "barcode": "115120141",
+          "title": "פטקס מיטה אורתופדית",
+          "variant": "שחור / 90X70X8",
+          "oldPrice": "469.00",
+          "newPrice": "439.00",
+          "diff": "-30.00",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-אורתופדית"
+        },
+        {
+          "barcode": "819776025052",
+          "title": "פטקס מיטה רטרו",
+          "variant": "חום+קרם / 110 ס\"מ",
+          "oldPrice": "369.00",
+          "newPrice": "399.00",
+          "diff": "30.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-רטרו-חום-קרם-60-סמ"
+        },
+        {
+          "barcode": "7290115120165",
+          "title": "פטקס מיטה אורתופדית",
+          "variant": "אדום / 60X50X8",
+          "oldPrice": "249.00",
+          "newPrice": "279.00",
+          "diff": "30.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-אורתופדית"
+        },
+        {
+          "barcode": "819776025304",
+          "title": "פטקס מיטה רטרו",
+          "variant": "אפור+ירוק / 75 ס\"מ",
+          "oldPrice": "189.00",
+          "newPrice": "209.00",
+          "diff": "20.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-רטרו-חום-קרם-60-סמ"
+        },
+        {
+          "barcode": "819776025243",
+          "title": "פטקס מיטה רטרו",
+          "variant": "שחור+חום / 110 ס\"מ",
+          "oldPrice": "419.00",
+          "newPrice": "399.00",
+          "diff": "-20.00",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-רטרו-חום-קרם-60-סמ"
+        },
+        {
+          "barcode": "7290115120189",
+          "title": "פטקס מיטה אורתופדית",
+          "variant": "אדום / 90X70X8",
+          "oldPrice": "419.00",
+          "newPrice": "439.00",
+          "diff": "20.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-אורתופדית"
+        },
+        {
+          "barcode": "115120196",
+          "title": "פטקס מיטה אורתופדית",
+          "variant": "אדום / 110X70X8",
+          "oldPrice": "499.00",
+          "newPrice": "509.00",
+          "diff": "10.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-אורתופדית"
+        },
+        {
+          "barcode": "7290000479088",
+          "title": "פטקס מיטה אורתופדית",
+          "variant": "שחור / 110X70X8",
+          "oldPrice": "499.00",
+          "newPrice": "509.00",
+          "diff": "10.00",
+          "direction": "up",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-אורתופדית"
+        },
+        {
+          "barcode": "7290000479095",
+          "title": "פטקס מיטה אורתופדית",
+          "variant": "חום / 110X70X8",
+          "oldPrice": "519.00",
+          "newPrice": "509.00",
+          "diff": "-10.00",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-אורתופדית"
+        },
+        {
+          "barcode": "7290115120103",
+          "title": "פטקס מיטה אורתופדית",
+          "variant": "חום / M",
+          "oldPrice": "449.00",
+          "newPrice": "439.00",
+          "diff": "-10.00",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטה-אורתופדית"
+        },
+        {
+          "barcode": "115121506",
+          "title": "פטקס מיטת לאונג'ר",
+          "variant": "שחור-תכלת / 110 ס\"מ",
+          "oldPrice": "465.00",
+          "newPrice": "459.00",
+          "diff": "-6.00",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/פטקס-מיטת-לאונגר"
+        },
+        {
+          "barcode": "50728",
+          "title": "פרקטיקט חול מתגבש 14 ק\"ג",
+          "variant": "",
+          "oldPrice": "91.90",
+          "newPrice": "89.00",
+          "diff": "-2.90",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/חול-מתגבש-14קג-practicat"
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "updatedAt": "13.12.2026, 21:41",
       "count": 1,
