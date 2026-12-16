@@ -1,6 +1,23 @@
 {
   "runs": [
     {
+      "date": "2026-12-16",
+      "updatedAt": "16.12.2026, 17:44",
+      "count": 1,
+      "changes": [
+        {
+          "barcode": "22517506950",
+          "title": "שירותים הייטק ג'מבו לחתול Catit",
+          "variant": "",
+          "oldPrice": "353.90",
+          "newPrice": "285.00",
+          "diff": "-68.90",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/שירותים-הייטק-גמבו-לחתול"
+        }
+      ]
+    },
+    {
       "date": "2026-12-14",
       "updatedAt": "14.12.2026, 23:55",
       "count": 17,
