@@ -1,6 +1,107 @@
 {
-  "date": "2026-12-19",
-  "updatedAt": "19.12.2026, 12:26",
-  "count": 0,
-  "changes": []
+  "date": "2026-12-20",
+  "updatedAt": "20.12.2026, 12:32",
+  "count": 10,
+  "changes": [
+    {
+      "barcode": "2020405775928",
+      "title": "כלוב אילוף לכלב",
+      "variant": "107 ס\"מ",
+      "oldPrice": "399.00",
+      "newPrice": "309.00",
+      "diff": "-90.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/כלוב-אילוף-107-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775935",
+      "title": "כלוב אילוף לכלב",
+      "variant": "121 ס\"מ",
+      "oldPrice": "459.00",
+      "newPrice": "389.00",
+      "diff": "-70.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/כלוב-אילוף-107-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775959",
+      "title": "גדר אילוף לכלב",
+      "variant": "76 ס\"מ",
+      "oldPrice": "275.00",
+      "newPrice": "209.00",
+      "diff": "-66.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/גדר-אילוף-61-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775911",
+      "title": "כלוב אילוף לכלב",
+      "variant": "92 ס\"מ",
+      "oldPrice": "299.00",
+      "newPrice": "249.00",
+      "diff": "-50.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/כלוב-אילוף-107-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775973",
+      "title": "גדר אילוף לכלב",
+      "variant": "107 ס\"מ",
+      "oldPrice": "339.00",
+      "newPrice": "299.00",
+      "diff": "-40.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/גדר-אילוף-61-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775904",
+      "title": "כלוב אילוף לכלב",
+      "variant": "76 ס\"מ",
+      "oldPrice": "229.00",
+      "newPrice": "198.90",
+      "diff": "-30.10",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/כלוב-אילוף-107-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775942",
+      "title": "גדר אילוף לכלב",
+      "variant": "61 ס\"מ",
+      "oldPrice": "209.00",
+      "newPrice": "189.00",
+      "diff": "-20.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/גדר-אילוף-61-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775966",
+      "title": "גדר אילוף לכלב",
+      "variant": "91 ס\"מ",
+      "oldPrice": "289.00",
+      "newPrice": "269.00",
+      "diff": "-20.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/גדר-אילוף-61-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775898",
+      "title": "כלוב אילוף לכלב",
+      "variant": "61 ס\"מ",
+      "oldPrice": "185.00",
+      "newPrice": "179.00",
+      "diff": "-6.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/כלוב-אילוף-107-סמ-פנורמה"
+    },
+    {
+      "barcode": "2020406775980",
+      "title": "גדר אילוף לכלב",
+      "variant": "122 ס\"מ",
+      "oldPrice": "395.00",
+      "newPrice": "389.00",
+      "diff": "-6.00",
+      "direction": "down",
+      "url": "https://www.anipet.co.il/products/גדר-אילוף-61-סמ-פנורמה"
+    }
+  ]
 }
