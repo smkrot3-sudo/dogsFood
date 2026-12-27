@@ -1,10 +1,10 @@
 {
-  "updatedAt": "25.12.2026, 13:54",
-  "date": "2026-12-25",
+  "updatedAt": "26.12.2026, 13:24",
+  "date": "2026-12-26",
   "stats": {
-    "withBarcode": 2520,
+    "withBarcode": 2519,
     "withoutBarcode": 0,
-    "total": 2520
+    "total": 2519
   },
   "byBarcode": {
     "174": {
@@ -3848,7 +3848,7 @@
       "variant": "7 ק\"ג",
       "price": "125.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "בונזו",
       "handle": "בונזו-כלב-גזע-קטן-7-קילו",
       "url": "https://www.anipet.co.il/products/בונזו-כלב-גזע-קטן-7-קילו",
@@ -6786,7 +6786,7 @@
       "variant": "אפור+ירוק / 110 ס\"מ",
       "price": "399.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "PetEx",
       "handle": "פטקס-מיטה-רטרו-חום-קרם-60-סמ",
       "url": "https://www.anipet.co.il/products/פטקס-מיטה-רטרו-חום-קרם-60-סמ",
@@ -8495,19 +8495,6 @@
       "url": "https://www.anipet.co.il/products/צלחת-האכלה-איטית",
       "productId": 15634507104627,
       "variantId": 67290559054195
-    },
-    "8050040835546": {
-      "barcode": "8050040835546",
-      "title": "מיטה מתקפלת לכלב 118*80 ס''מ",
-      "variant": "",
-      "price": "199.00",
-      "compareAtPrice": null,
-      "available": false,
-      "vendor": "מיטות ומזרונים",
-      "handle": "מיטה-מתקפלת-לכלב-118-80-סמ",
-      "url": "https://www.anipet.co.il/products/מיטה-מתקפלת-לכלב-118-80-סמ",
-      "productId": 15634507956595,
-      "variantId": 67290560528755
     },
     "743746062849": {
       "barcode": "743746062849",
@@ -33529,7 +33516,7 @@
       "variant": "אפור+ירוק / 110 ס\"מ",
       "price": "399.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "PetEx",
       "handle": "פטקס-מיטה-רטרו-חום-קרם-60-סמ",
       "url": "https://www.anipet.co.il/products/פטקס-מיטה-רטרו-חום-קרם-60-סמ",
@@ -35329,19 +35316,6 @@
       "url": "https://www.anipet.co.il/products/צלחת-האכלה-איטית",
       "productId": 15634507104627,
       "variantId": 67290559054195
-    },
-    {
-      "barcode": "8050040835546",
-      "title": "מיטה מתקפלת לכלב 118*80 ס''מ",
-      "variant": "",
-      "price": "199.00",
-      "compareAtPrice": null,
-      "available": false,
-      "vendor": "מיטות ומזרונים",
-      "handle": "מיטה-מתקפלת-לכלב-118-80-סמ",
-      "url": "https://www.anipet.co.il/products/מיטה-מתקפלת-לכלב-118-80-סמ",
-      "productId": 15634507956595,
-      "variantId": 67290560528755
     },
     {
       "barcode": "743746062849",
@@ -64209,7 +64183,7 @@
       "variant": "7 ק\"ג",
       "price": "125.00",
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "vendor": "בונזו",
       "handle": "בונזו-כלב-גזע-קטן-7-קילו",
       "url": "https://www.anipet.co.il/products/בונזו-כלב-גזע-קטן-7-קילו",
