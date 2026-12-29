@@ -1,6 +1,67 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "28.12.2026, 15:51",
-  "count": 0,
-  "changes": []
+  "date": "2026-12-29",
+  "updatedAt": "29.12.2026, 15:15",
+  "count": 6,
+  "changes": [
+    {
+      "barcode": "3016505933634",
+      "title": "O&B קוביות ברווז עם סיבי בשר 500 גרם",
+      "variant": "",
+      "oldPrice": "69.00",
+      "newPrice": "95.00",
+      "diff": "26.00",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/o-b-קוביות-ברווז-עם-סיבי-בשר-500-גרם"
+    },
+    {
+      "barcode": "3016505927558",
+      "title": "O&B אוזני ארנב עם כבש 500 גרם",
+      "variant": "",
+      "oldPrice": "85.00",
+      "newPrice": "95.00",
+      "diff": "10.00",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/o-b-אוזני-ארנב-עם-כבש-500-גרם"
+    },
+    {
+      "barcode": "3016505924960",
+      "title": "O&B מטבעות פילה ברווז משויש 500 גרם",
+      "variant": "",
+      "oldPrice": "85.00",
+      "newPrice": "95.00",
+      "diff": "10.00",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/o-b-מטבעות-פילה-ברווז-משויש-500-גרם"
+    },
+    {
+      "barcode": "3016505934624",
+      "title": "O&B אוזני ארנב במילוי חזה עוף 500 גרם",
+      "variant": "",
+      "oldPrice": "85.00",
+      "newPrice": "95.00",
+      "diff": "10.00",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/o-b-אוזני-ארנב-במילוי-חזה-עוף-500-גרם"
+    },
+    {
+      "barcode": "3016505924274",
+      "title": "O&B אוזני ארנב עם ברווז 500 גרם",
+      "variant": "",
+      "oldPrice": "85.00",
+      "newPrice": "95.00",
+      "diff": "10.00",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/o-b-אוזני-ארנב-עם-ברווז-500-גרם"
+    },
+    {
+      "barcode": "3016505934006",
+      "title": "O&B קוביות עוף עם סיבי בשר 80 גרם",
+      "variant": "",
+      "oldPrice": "19.00",
+      "newPrice": "22.00",
+      "diff": "3.00",
+      "direction": "up",
+      "url": "https://www.anipet.co.il/products/o-b-קוביות-עוף-עם-סיבי-בשר-80-גרם"
+    }
+  ]
 }
