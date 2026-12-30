@@ -1,6 +1,23 @@
 {
   "runs": [
     {
+      "date": "2026-12-30",
+      "updatedAt": "30.12.2026, 14:29",
+      "count": 1,
+      "changes": [
+        {
+          "barcode": "860",
+          "title": "רויאל קנין חתול פיט",
+          "variant": "2 ק\"ג",
+          "oldPrice": "170.00",
+          "newPrice": "119.00",
+          "diff": "-51.00",
+          "direction": "down",
+          "url": "https://www.anipet.co.il/products/רויאל-קנין-חתול-פיט-4-קילו"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "updatedAt": "29.12.2026, 15:15",
       "count": 6,
