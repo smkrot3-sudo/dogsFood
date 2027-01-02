@@ -1,6 +1,6 @@
 {
-  "updatedAt": "1.1.2027, 15:22",
-  "date": "2027-01-01",
+  "updatedAt": "2.1.2027, 13:54",
+  "date": "2027-01-02",
   "stats": {
     "withBarcode": 2521,
     "withoutBarcode": 0,
@@ -27885,7 +27885,7 @@
       "variant": "29 ס\"מ",
       "price": "179.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "ריינטק",
       "handle": "ריבוס-סטנד-מתכוונן-2-צלחות-נרוסטה-25-סמ",
       "url": "https://www.anipet.co.il/products/ריבוס-סטנד-מתכוונן-2-צלחות-נרוסטה-25-סמ",
@@ -58164,7 +58164,7 @@
       "variant": "29 ס\"מ",
       "price": "179.00",
       "compareAtPrice": null,
-      "available": false,
+      "available": true,
       "vendor": "ריינטק",
       "handle": "ריבוס-סטנד-מתכוונן-2-צלחות-נרוסטה-25-סמ",
       "url": "https://www.anipet.co.il/products/ריבוס-סטנד-מתכוונן-2-צלחות-נרוסטה-25-סמ",
